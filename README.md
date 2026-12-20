@@ -2,7 +2,7 @@
 
 Coda One is a writing toolkit for people who want their drafts to sound like they wrote them. Four tools sit on the web and in a Chrome extension: **AI Detector**, **Humanizer**, **Rewriter**, and **Grammar Checker**.
 
-This repository is the public home for the December 2026 press kit and the 2026 Ogilvy-style social campaigns.
+This repository is the public home for the December 2026 press kit and the 2026 editorial social campaigns.
 
 ![Coda One brand sheet](press-kit/coda-one-brand-sheet.png)
 

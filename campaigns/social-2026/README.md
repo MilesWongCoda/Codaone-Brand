@@ -1,4 +1,4 @@
-# Coda One — 2026 Ogilvy Social Campaigns
+# Coda One — 2026 Editorial Social Campaigns
 
 Print-ad style social assets for Coda One ("Write with help. Still sound like you."). Each static campaign day is rendered for Instagram (4:5), Pinterest (2:3), and X (16:9), with mobile-high-readability typography. Vertical reels are 1080×1920, 30 fps, H.264 + AAC 48 kHz.
 
