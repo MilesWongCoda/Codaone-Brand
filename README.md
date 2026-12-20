@@ -2,7 +2,7 @@
 
 Coda One is a writing toolkit for people who want their drafts to sound like they wrote them. Four tools sit on the web and in a Chrome extension: **AI Detector**, **Humanizer**, **Rewriter**, and **Grammar Checker**.
 
-This repository is the public home for the December 2026 press kit and the Month 1 Ogilvy-style social campaign.
+This repository is the public home for the December 2026 press kit and the 2026 Ogilvy-style social campaigns.
 
 ![Coda One brand sheet](press-kit/coda-one-brand-sheet.png)
 
@@ -16,9 +16,9 @@ Coda One reads a draft sentence by sentence and highlights the lines that sound 
 
 ## Official links
 
-- [Homepage](https://www.codaone.ai/?utm_source=github-codaone-brand&utm_medium=social&utm_campaign=month1-ogilvy)
-- [AI Detector](https://www.codaone.ai/ai-detector/?utm_source=github-codaone-brand&utm_medium=social&utm_campaign=month1-ogilvy)
-- [AI Humanizer](https://www.codaone.ai/ai-humanizer/?utm_source=github-codaone-brand&utm_medium=social&utm_campaign=month1-ogilvy)
+- [Homepage](https://www.codaone.ai/?utm_source=github-codaone-brand&utm_medium=social&utm_campaign=social-2026)
+- [AI Detector](https://www.codaone.ai/ai-detector/?utm_source=github-codaone-brand&utm_medium=social&utm_campaign=social-2026)
+- [AI Humanizer](https://www.codaone.ai/ai-humanizer/?utm_source=github-codaone-brand&utm_medium=social&utm_campaign=social-2026)
 - [Chrome Extension](https://chromewebstore.google.com/detail/codaone-ai-writing-assist/ieomknnokmlomhmpkkpdjibkmjpfodpp)
 - [Official Press Kit](https://www.codaone.ai/press/)
 - [Chrome Extension Promo Videos](https://www.codaone.ai/video/chrome-extension/)
@@ -67,41 +67,48 @@ The December 2026 press kit is in [`press-kit/`](press-kit/):
 
 Press contact: [chloe@codaone.ai](mailto:chloe@codaone.ai)
 
-## Month 1 campaign
+## 2026 social campaigns
 
-The Month 1 Ogilvy-style campaign is a 30-day social series: 26 classic print ads on cream or forest, plus four weekly visual-irony heroes. Each day ships as Instagram, Pinterest, and X artwork.
+The full 2026 pack lives in [`campaigns/social-2026/`](campaigns/social-2026/). Usage notes are in [`campaigns/social-2026/README.md`](campaigns/social-2026/README.md).
 
-![Month 1 contact sheet](campaigns/month1-ogilvy/contact-sheet-month1.png)
+Static campaign days are rendered for Instagram (4:5), Pinterest (2:3), and X (16:9), with mobile-high-readability typography. Vertical reels and viral pilot videos are 1080×1920.
 
-The posting calendar and captions are in [`campaigns/month1-ogilvy/month1-schedule.csv`](campaigns/month1-ogilvy/month1-schedule.csv). Daily files:
+| Pack | Contents |
+| --- | --- |
+| [`month01/`](campaigns/social-2026/month01/) | Month 01 static pack: 90 PNGs, contact sheet, manifest, schedule, and 3 Month 01 reels |
+| [`month02/`](campaigns/social-2026/month02/) | Month 02 static pack: 84 PNGs, contact sheet, manifest, and schedule |
+| [`month03/`](campaigns/social-2026/month03/) | Month 03 static pack: 93 PNGs, contact sheet, manifest, and schedule |
+| [`month07/`](campaigns/social-2026/month07/) | Month 07 static pack: 93 PNGs, contact sheet, manifest, and schedule |
+| [`videos/`](campaigns/social-2026/videos/) | 33 vertical reels for Months 02–12, plus year video manifest and schedule |
+| [`viral-pilot/`](campaigns/social-2026/viral-pilot/) | 5 viral pilot videos, plus manifest and schedule |
 
-- [`campaigns/month1-ogilvy/ig/`](campaigns/month1-ogilvy/ig/) — 30 Instagram PNGs
-- [`campaigns/month1-ogilvy/pinterest/`](campaigns/month1-ogilvy/pinterest/) — 30 Pinterest PNGs
-- [`campaigns/month1-ogilvy/x/`](campaigns/month1-ogilvy/x/) — 30 X PNGs
+Together the year pack includes **36 vertical reels** across Months 01–12 (3 in Month 01, plus 33 for Months 02–12) and **5 viral pilot videos**.
+
+![Month 01 contact sheet](campaigns/social-2026/month01/contact-sheet-month1.png)
 
 ### Hero visuals
 
 **Day 01 — AI Cliché Anatomy**
 
-![Day 01: Nobody objects to a little help. They object to reading a paragraph nobody wrote.](campaigns/month1-ogilvy/x/day-01.png)
+![Day 01: Nobody objects to a little help. They object to reading a paragraph nobody wrote.](campaigns/social-2026/month01/x/day-01.png)
 
 **Day 07 — Craft & Voice**
 
-![Day 07: Everyone has the same AI. Not everyone has the same voice.](campaigns/month1-ogilvy/x/day-07.png)
+![Day 07: Everyone has the same AI. Not everyone has the same voice.](campaigns/social-2026/month01/x/day-07.png)
 
 **Day 14 — Readers Notice**
 
-![Day 14: Sounding like everyone else is the fastest way to be ignored.](campaigns/month1-ogilvy/x/day-14.png)
+![Day 14: Sounding like everyone else is the fastest way to be ignored.](campaigns/social-2026/month01/x/day-14.png)
 
 **Day 21 — AI Cliché Anatomy**
 
-![Day 21: Your readers can tell who wrote the memo. And who didn’t.](campaigns/month1-ogilvy/x/day-21.png)
+![Day 21: Your readers can tell who wrote the memo. And who didn’t.](campaigns/social-2026/month01/x/day-21.png)
 
 ## Repository layout
 
 ```
 press-kit/                     December 2026 official press kit
-campaigns/month1-ogilvy/       Month 1 30-day social campaign
+campaigns/social-2026/         2026 social campaigns: static packs, reels, viral pilots
 README.md                      This showcase
 ```
 
